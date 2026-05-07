@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pollo Frito</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Barra de Navegacion-->
+    <nav class="navbar navbar-expand-lg bg-warning">
+
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Pollo Frito</a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#">Menú</a>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link" href="#">Nosotros</a>
+              </li>
+              
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contacto</a>
+              </li>
+
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+        
+      <!-- Carrusel de imagen -->
+
+          <div id="slider1" class="carousel slide">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#slider1" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+              <button type="button" data-bs-target="#slider1" data-bs-slide-to="1". aria-label="Slide 2"></button>
+              <button type="button" data-bs-target="#slider1" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="img/pollo1.webp" class="d-block w-100" alt="..." style ="height: 500px; object-fit: cover;">
+                
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                  <h5>El mejor pollo frito</h5>
+                  <p>¡Prueba nuestro pollo frito delicioso y crujiente!</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/pollo2.jpg" class="d-block w-100" alt="..." style ="height: 500px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                  <h5>Ingredientes siempre frescos</h5>
+                  <p>Utilizamos solo los mejores ingredientes para garantizar la calidad de nuestros plato.</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="img/pollo3.avif" class="d-block w-100" alt="..." style ="height: 500px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                  <h5>Reconocidos mundialmente por nuestra receta</h5>
+                  <p>¡Nuestra receta tradicional ha sido reconocida a nivel internacional!</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#slider1" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#slider1" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+
+
+        <!-- Ejemplos -->
+        <section class="container">.
+            <div class="row">
+                <div class="col-lg-4 col-md-6"> <!-- "4" - Puede ir del 1-12 -->
+                    <h1>Bloque 1</h1>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorem corrupti enim adipisci vitae unde deleniti nihil molestias dicta, accusamus vel laboriosam repellendus saepe sapiente quo consequatur ut ex sequi perferendis!</p>
+                </div>
+
+                <div class="col-lg-8 col-md-6">
+                <h1>Bloque 2</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Unde saepe inventore sapiente accusantium repellendus in ea aliquam ad minus est. Labore quisquam eum fugiat accusamus, tenetur atque animi nam possimus!</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Banner -->
+         <section class="container my-4"> <!-- Puede ser del 1-5 -->
+            <div class="row aling-items-center">
+                <div class="col-lg-6">
+                    <img src="img/pollo4.png" alt="Pollito" class="img-fluid rounded shadow">
+                </div>
+
+                <div class="col-lg-6">
+                    <h2>Nuestro Pollo Frito</h2>
+                    <p class="lead text-secondary">¡El mejor Pollo Frito del mundo!</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas maxime doloribus libero, voluptate quia veritatis rerum! Beatae velit quis delectus reiciendis sequi, soluta, nostrum, commodi amet voluptas saepe repellat. Ea.</p>
+                    <div class="d-flex gap-2 flex-wrap">
+                        <a href="#" class="btn btn-outline-primary">Ver nuestro menú</a>
+                        <a href="#" class="btn btn-primary">Ordenar ahora</a>
+
+                    </div>
+                </div>
+            </div>
+         </section>
+
+
+        <!-- Tarjetas -->
+         <section class="container bg-light py-3">
+            <div class="row">
+                <article class="col-lg-3 mt-3">
+                    <div class="car">
+                        <img src="img/pollo5.avif" alt="Pollo" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Pollo Frito</h5>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita repudiandae, pariatur quae autem in vero quos vel fugiat illum odio, porro laboriosam voluptatem veritatis quibusdam aspernatur iusto neque? Numquam, exercitationem?</p>
+
+                            <a href="#" class="btn btn-secondary">Ordena ahora</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-lg-3 mt-3">
+                    <div class="car">
+                        <img src="img/pollo5.avif" alt="Pollo" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Pollo Frito</h5>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita repudiandae, pariatur quae autem in vero quos vel fugiat illum odio, porro laboriosam voluptatem veritatis quibusdam aspernatur iusto neque? Numquam, exercitationem?</p>
+
+                            <a href="#" class="btn btn-secondary">Ordena ahora</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-lg-3 mt-3">
+                    <div class="car">
+                        <img src="img/pollo5.avif" alt="Pollo" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Pollo Frito</h5>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita repudiandae, pariatur quae autem in vero quos vel fugiat illum odio, porro laboriosam voluptatem veritatis quibusdam aspernatur iusto neque? Numquam, exercitationem?</p>
+
+                            <a href="#" class="btn btn-secondary">Ordena ahora</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-lg-3 mt-3">
+                    <div class="car">
+                        <img src="img/pollo5.avif" alt="Pollo" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Pollo Frito</h5>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita repudiandae, pariatur quae autem in vero quos vel fugiat illum odio, porro laboriosam voluptatem veritatis quibusdam aspernatur iusto neque? Numquam, exercitationem?</p>
+
+                            <a href="#" class="btn btn-secondary">Ordena ahora</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-lg-3 mt-3">
+                    <div class="car">
+                        <img src="img/pollo5.avif" alt="Pollo" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Pollo Frito</h5>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita repudiandae, pariatur quae autem in vero quos vel fugiat illum odio, porro laboriosam voluptatem veritatis quibusdam aspernatur iusto neque? Numquam, exercitationem?</p>
+
+                            <a href="#" class="btn btn-secondary">Ordena ahora</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-lg-3 mt-3">
+                    <div class="car">
+                        <img src="img/pollo5.avif" alt="Pollo" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Pollo Frito</h5>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita repudiandae, pariatur quae autem in vero quos vel fugiat illum odio, porro laboriosam voluptatem veritatis quibusdam aspernatur iusto neque? Numquam, exercitationem?</p>
+
+                            <a href="#" class="btn btn-secondary">Ordena ahora</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+         </section>
+
+         <!-- Footer -->
+        <footer class="navbar bg-warning">
+            <p class="mx-auto">Derechos reservados &copy; 2026 Pollo Frito - Walter Ramírez - 20250482</p>
+        </footer>
+
+
+        <!-- Bootstrap JS -->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
